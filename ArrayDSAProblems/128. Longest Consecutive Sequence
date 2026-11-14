@@ -1,0 +1,17 @@
+class Solution:
+    def longestConsecutive(self, nums):
+        numSet = set(nums)
+        ans = 0
+
+        for num in numSet:
+            if num - 1 not in numSet:
+                count = 1
+                curr = num
+
+                while curr + 1 in numSet:
+                    curr += 1
+                    count += 1
+
+                ans = max(ans, count)
+
+        return ans
