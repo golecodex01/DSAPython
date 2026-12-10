@@ -1,13 +1,13 @@
 class Solution:
     def reverseArray(self, arr):
-        left=0
-        right=len(arr)-1
-        while  left<=right:
+        l=0
+        r=len(arr)-1
+        while  l<=r:
             temp=arr[left]
-            arr[left]=arr[right]
-            arr[right]=temp
-            left+=1
-            right-=1
+            arr[l]=arr[r]
+            arr[r]=temp
+            l+=1
+            r-=1
         
         
         
